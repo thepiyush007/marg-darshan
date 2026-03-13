@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dental Diva – Your Smile, Our Passion</title>
+  <meta name="description" content="Dental Diva Clinic offers modern dental care including teeth whitening, braces, implants, root canal and more. Book your appointment today!" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="logo">
+        <span class="logo-icon">🦷</span> Dental Diva
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#doctor">Doctor</a>
+        <a href="#appointment">Appointment</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#location">Location</a>
+        <a href="#appointment" class="nav-cta">Book Now</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="nav-overlay" id="navOverlay"></div>
+  </nav>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Your Smile Deserves the <span>Best Care</span></h1>
+        <p>Welcome to Dental Diva — where advanced dental technology meets a warm, caring touch. Experience world-class dental treatments in a modern and comfortable environment.</p>
+        <div class="hero-buttons">
+          <a href="#appointment" class="btn btn-primary">Book Appointment</a>
+          <a href="#services" class="btn btn-outline">Our Services</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-emoji">😁</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services Section ===== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Services</h2>
+        <p>We provide comprehensive dental care using state-of-the-art technology and gentle techniques.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">✨</div>
+          <h3>Teeth Whitening</h3>
+          <p>Get a brighter, whiter smile with our professional in-office and take-home whitening treatments.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🦷</div>
+          <h3>Dental Implants</h3>
+          <p>Permanent, natural-looking tooth replacements that restore your smile and confidence.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">😬</div>
+          <h3>Braces &amp; Aligners</h3>
+          <p>Straighten your teeth with traditional braces or invisible aligners for a perfect smile.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🔬</div>
+          <h3>Root Canal</h3>
+          <p>Painless root canal treatment using advanced technology to save and restore damaged teeth.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">👑</div>
+          <h3>Crowns &amp; Bridges</h3>
+          <p>Custom-crafted dental crowns and bridges to restore damaged or missing teeth beautifully.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🧹</div>
+          <h3>Cleaning &amp; Prevention</h3>
+          <p>Regular dental cleanings, check-ups and preventive care for lasting oral health.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Doctor Section ===== -->
+  <section class="doctor section" id="doctor">
+    <div class="container">
+      <div class="section-title">
+        <h2>Meet Our Doctor</h2>
+        <p>Experienced, caring and dedicated to giving you the best dental experience.</p>
+      </div>
+      <div class="doctor-content">
+        <div class="doctor-image">
+          <div class="doctor-avatar">👩‍⚕️</div>
+        </div>
+        <div class="doctor-info">
+          <h3>Dr. Priya Sharma</h3>
+          <p class="specialty">BDS, MDS – Cosmetic &amp; Implant Dentistry</p>
+          <p>Dr. Priya Sharma is the founder and lead dentist at Dental Diva. With over 12 years of experience in cosmetic and implant dentistry, she is passionate about creating beautiful, healthy smiles. She combines cutting-edge technology with a gentle, patient-first approach to make every visit comfortable and stress-free.</p>
+          <div class="credentials">
+            <span class="credential-tag">🎓 MDS Prosthodontics</span>
+            <span class="credential-tag">🏅 Fellowship in Implantology</span>
+            <span class="credential-tag">🌟 Invisalign Certified</span>
+            <span class="credential-tag">📋 IDA Member</span>
+          </div>
+          <div class="stats-row">
+            <div class="stat-item">
+              <div class="stat-number">12+</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">8000+</div>
+              <div class="stat-label">Happy Patients</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">4.9</div>
+              <div class="stat-label">Google Rating</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Appointment Section ===== -->
+  <section class="appointment section" id="appointment">
+    <div class="container">
+      <div class="section-title">
+        <h2>Book an Appointment</h2>
+        <p>Schedule your visit online — we'll confirm your appointment shortly.</p>
+      </div>
+      <form class="appointment-form" id="appointmentForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="patientName">Full Name *</label>
+            <input type="text" id="patientName" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="patientPhone">Phone Number *</label>
+            <input type="tel" id="patientPhone" placeholder="+91 98765 43210" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="appointmentDate">Preferred Date *</label>
+            <input type="date" id="appointmentDate" required />
+          </div>
+          <div class="form-group">
+            <label for="appointmentService">Service *</label>
+            <select id="appointmentService" required>
+              <option value="">Select a service</option>
+              <option value="checkup">General Check-up</option>
+              <option value="whitening">Teeth Whitening</option>
+              <option value="implants">Dental Implants</option>
+              <option value="braces">Braces &amp; Aligners</option>
+              <option value="rootcanal">Root Canal</option>
+              <option value="crowns">Crowns &amp; Bridges</option>
+              <option value="cleaning">Cleaning &amp; Prevention</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="appointmentNotes">Additional Notes</label>
+          <textarea id="appointmentNotes" rows="3" placeholder="Any specific concerns or requests..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">Request Appointment</button>
+        <div class="form-message" id="formMessage"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Reviews Section ===== -->
+  <section class="reviews section" id="reviews">
+    <div class="container">
+      <div class="section-title">
+        <h2>Patient Reviews</h2>
+        <p>Hear what our patients say about their experience at Dental Diva.</p>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Best dental experience I've ever had! Dr. Priya is incredibly gentle and the clinic is so modern and clean. My teeth whitening results were amazing!"</p>
+          <div class="review-author">
+            <div class="review-avatar">A</div>
+            <div>
+              <div class="review-name">Anita Verma</div>
+              <div class="review-date">2 weeks ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Got my dental implant done here and I'm so happy with the result. The entire team is professional, friendly and made me feel at ease throughout."</p>
+          <div class="review-author">
+            <div class="review-avatar">R</div>
+            <div>
+              <div class="review-name">Rajesh Kumar</div>
+              <div class="review-date">1 month ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"I was always scared of dentists but Dr. Priya changed that completely. She explained everything so patiently. My root canal was completely painless!"</p>
+          <div class="review-author">
+            <div class="review-avatar">S</div>
+            <div>
+              <div class="review-name">Sneha Patel</div>
+              <div class="review-date">3 weeks ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Excellent clinic with latest technology. Got my braces done here and the results are fantastic. Dr. Priya is truly a perfectionist!"</p>
+          <div class="review-author">
+            <div class="review-avatar">M</div>
+            <div>
+              <div class="review-name">Meera Joshi</div>
+              <div class="review-date">1 week ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Great experience every time I visit. The staff is warm and welcoming. Highly recommend Dental Diva for anyone looking for quality dental care."</p>
+          <div class="review-author">
+            <div class="review-avatar">V</div>
+            <div>
+              <div class="review-name">Vikram Singh</div>
+              <div class="review-date">2 months ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"My whole family gets treated here. From kids to grandparents, everyone loves Dr. Priya. The clinic is impeccably clean and well-equipped."</p>
+          <div class="review-author">
+            <div class="review-avatar">P</div>
+            <div>
+              <div class="review-name">Pooja Agarwal</div>
+              <div class="review-date">5 days ago</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Location Section ===== -->
+  <section class="location section" id="location">
+    <div class="container">
+      <div class="section-title">
+        <h2>Find Us</h2>
+        <p>Visit our modern, conveniently located clinic.</p>
+      </div>
+      <div class="location-content">
+        <div class="location-details">
+          <h3>Dental Diva Clinic</h3>
+          <div class="location-item">
+            <span class="location-icon">📍</span>
+            <div class="location-text">
+              <h4>Address</h4>
+              <p>123, Smile Avenue, MG Road, Bengaluru, Karnataka 560001</p>
+            </div>
+          </div>
+          <div class="location-item">
+            <span class="location-icon">📞</span>
+            <div class="location-text">
+              <h4>Phone</h4>
+              <p>+91 98765 43210</p>
+            </div>
+          </div>
+          <div class="location-item">
+            <span class="location-icon">✉️</span>
+            <div class="location-text">
+              <h4>Email</h4>
+              <p>hello@dentaldiva.in</p>
+            </div>
+          </div>
+          <div class="location-item">
+            <span class="location-icon">🕐</span>
+            <div class="location-text">
+              <h4>Working Hours</h4>
+              <p>Mon – Sat: 9:00 AM – 8:00 PM<br />Sunday: 10:00 AM – 2:00 PM</p>
+            </div>
+          </div>
+        </div>
+        <div class="map-container">
+          <iframe
+            title="Dental Diva Clinic Location"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.003!2d77.6099!3d12.9751!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDU4JzMwLjQiTiA3N8KwMzYnMzUuNiJF!5e0!3m2!1sen!2sin!4v1"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-icon">🦷</span> Dental Diva
+          </div>
+          <p>Your trusted dental care partner. We are committed to providing the highest quality dental services with a personal touch.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#doctor">Doctor</a>
+          <a href="#appointment">Book Appointment</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#location">Location</a>
+        </div>
+        <div class="footer-hours">
+          <h4>Clinic Hours</h4>
+          <p>Monday – Saturday</p>
+          <p><strong>9:00 AM – 8:00 PM</strong></p>
+          <p style="margin-top: 8px;">Sunday</p>
+          <p><strong>10:00 AM – 2:00 PM</strong></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Dental Diva Clinic. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== WhatsApp FAB ===== -->
+  <a href="https://wa.me/919876543210?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20Dental%20Diva."
+     class="whatsapp-fab"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+      <path d="M16.004 0C7.175 0 .002 7.173.002 16.002c0 2.82.736 5.573 2.137 7.998L.01 32l8.188-2.147A15.938 15.938 0 0 0 16.004 32C24.832 32 32 24.827 32 15.998 32 7.173 24.832 0 16.004 0zm0 29.39a13.36 13.36 0 0 1-6.81-1.865l-.488-.29-5.065 1.328 1.352-4.937-.318-.505a13.316 13.316 0 0 1-2.046-7.12c0-7.39 6.015-13.4 13.407-13.4 7.39 0 13.4 6.01 13.4 13.4 0 7.392-6.042 13.39-13.432 13.39zm7.35-10.032c-.403-.2-2.384-1.176-2.754-1.31-.37-.135-.64-.2-.908.2-.27.404-1.044 1.312-1.28 1.58-.235.27-.47.303-.872.1-.403-.2-1.7-.626-3.24-1.998-1.197-1.067-2.006-2.385-2.24-2.787-.236-.403-.025-.62.177-.82.182-.18.403-.47.605-.706.2-.235.27-.403.403-.672.135-.27.067-.505-.033-.706-.1-.2-.91-2.192-1.246-3.002-.328-.788-.662-.682-.908-.695-.235-.01-.505-.013-.775-.013-.27 0-.706.1-1.076.505-.37.403-1.413 1.38-1.413 3.37 0 1.987 1.447 3.908 1.648 4.177.2.27 2.844 4.34 6.892 6.085.963.416 1.714.664 2.3.85.967.307 1.847.264 2.543.16.776-.116 2.384-.975 2.72-1.916.336-.94.336-1.747.236-1.916-.1-.168-.37-.27-.775-.47z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
